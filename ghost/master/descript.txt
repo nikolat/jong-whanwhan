@@ -10,3 +10,5 @@ shiori,satori.dll
 icon,icon.ico
 readme.charset,UTF-8
 balloon,ふきだし７ No.3（黄）
+metainfo,https://raw.githubusercontent.com/nikolat/jong-whanwhan/main/.ukagaka/
+githubrepo,https://github.com/nikolat/jong-whanwhan
